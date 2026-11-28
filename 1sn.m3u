@@ -311,70 +311,77 @@ http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9540
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9539
 #EXTINF:-1 tvg-ID="" tvg-name="ALB: PENDIMI HD" tvg-logo="" group-title="Fetare",ALB: PENDIMI HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43959
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18245
+# SPORT - SUPERSport 1-7
 #EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 1 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport1_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 1 FHD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/655
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 1 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 1 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9501
 #EXTINF:-1 tvg-ID="sport1.al" tvg-name="ALB: Super sport 1" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport1_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super sport 1
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11430
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 7 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport7_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 7 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17525
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 7 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 7 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180446
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18246
 #EXTINF:-1 tvg-ID="supersport2.al" tvg-name="ALB: Super Sport 2 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport2_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 2 FHD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1324
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 2 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 2 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9500
 #EXTINF:-1 tvg-ID="sport2.al" tvg-name="ALB: Super Sport 2" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport2_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 2
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11431
 #EXTINF:-1 tvg-ID="sport2.al" tvg-name="ALB: Super Sport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 2 HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180441
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 3 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 3 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18247
 #EXTINF:-1 tvg-ID="supersport3.al" tvg-name="ALB: Super Sport 3 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport3_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 3 FHD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1325
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 3 FHD" tvg-logo="#http://123iptv.nl:88/live/nlines-skype/xzdfdggtery352645/11163.ts" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 3 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9499
 #EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 3 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 3 SD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180612
 #EXTINF:-1 tvg-ID="supersport3.al" tvg-name="ALB: Super Sport 3 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport3_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 3 HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11487
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 4 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 4 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74292
 #EXTINF:-1 tvg-ID="supersport4.al" tvg-name="ALB: Super Sport 4 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport4_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 4 FHD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1326
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 4 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 4 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/10844
 #EXTINF:-1 tvg-ID="sport4.al" tvg-name="ALB: Super Sport 4" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport4_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 4
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11489
 #EXTINF:-1 tvg-ID="sport4.al" tvg-name="ALB: Super Sport 4 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 4 HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180443
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 5 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 5 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74293
 #EXTINF:-1 tvg-ID="supersport5.al" tvg-name="ALB: Super Sport 5 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport5_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 5 FHD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1327
 #EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 5 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 5 SD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180613
 #EXTINF:-1 tvg-ID="sport5.al" tvg-name="ALB: Super Sport 5 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 5 HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180444
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 6 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 6 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74294
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 6 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180614
 #EXTINF:-1 tvg-ID="supersport6.al" tvg-name="ALB: Super Sport 6 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/supersport-6-al.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 FHD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17524
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 6 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 SD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180614
 #EXTINF:-1 tvg-ID="sport6.al" tvg-name="ALB: Super Sport 6 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180445
-#EXTINF:-1 tvg-ID="tringsportnews.al" tvg-name="ALB: Tring Sport News" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_news.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport News
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2219
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 1 News" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 1 News
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1323
-#EXTINF:-1 tvg-ID="tringsportnews.al" tvg-name="ALB: TRING SPORT NEWS HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_news.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: TRING SPORT NEWS HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/200
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 7 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport7_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 7 FHD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17525
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 7 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 7 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180446
+# Art Sport 1-6
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 1 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18245
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 2 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18246
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 3 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 3 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18247
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 4 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 4 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74292
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 5 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 5 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74293
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 6 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 6 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74294
+# Kujtesa Sport 1-4
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 1 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 1 FHD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9501
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 2 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 2 FHD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9500
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 3 FHD" tvg-logo="#http://123iptv.nl:88/live/nlines-skype/xzdfdggtery352645/11163.ts" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 3 FHD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9499
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 4 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 4 FHD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/10844
+# Super Sport Kosova 1-2
+#EXTINF:-1 tvg-ID="supersportkosova1.al" tvg-name="ALB: Super Sport Kosova 1" tvg-logo="http://s1.finoip.com:20000/live/nlineswithreshareforsaleALB/jdNysyxR41/11486.ts" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 1
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9535
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport Kosova 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 1 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1860
+#EXTINF:-1 tvg-ID="supersportkosova2.al" tvg-name="ALB: Super Sport Kosova 2" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9534
+#EXTINF:-1 tvg-ID="supersportkosova2.al" tvg-name="ALB: Super Sport Kosova 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 2 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1861
+# Tring Sport 1-4
 #EXTINF:-1 tvg-ID="tringsport1.al" tvg-name="ALB: Tring Sport 1 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_1.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 1 HD
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1328
 #EXTINF:-1 tvg-ID="tringsport1.al" tvg-name="ALB: Tring Sport 1 sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_1.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 1 sd
@@ -391,6 +398,25 @@ http://1sn.ns1.name:18800/steliosFull/deZfuHJU/663
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1331
 #EXTINF:-1 tvg-ID="tringsport4.al" tvg-name="ALB: Tring Sport 4" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 4
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/664
+# News dhe sporte të tjera
+#EXTINF:-1 tvg-ID="tringsportnews.al" tvg-name="ALB: Tring Sport News" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_news.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport News
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2219
+#EXTINF:-1 tvg-ID="tringsportnews.al" tvg-name="ALB: TRING SPORT NEWS HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_news.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: TRING SPORT NEWS HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/200
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 1 News" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 1 News
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1323
+#EXTINF:-1 tvg-ID="eurosport.al" tvg-name="ALB: Eurosport 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 1 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45549
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 1 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 1 SD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180609
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 2 HD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45541
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 2 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 2 SD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180610
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: Rtsh Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-sport-al.svg" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Rtsh Sport
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2189
+#EXTINF:-1 tvg-ID="" tvg-name="ALB: FightBox SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: FightBox SD
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180611
 #EXTINF:-1 tvg-ID="" tvg-name="ALB: Rtsh Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-sport-al.svg" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Rtsh Sport
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2189
 #EXTINF:-1 tvg-ID="" tvg-name="ALB:  ATV 4K" tvg-logo="" group-title="Shqipëtare",ALB:  ATV 4K
