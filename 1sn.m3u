@@ -1,593 +1,567 @@
 #EXTM3U
-#EXTINF:-1 tvg-ID="rtk.al" tvg-name="ALB: RTK 1 backup" tvg-logo="" group-title="Shqipëtare",ALB: RTK 1 backup
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/5336
-#EXTINF:-1 tvg-ID="rtk.al" tvg-name="ALB: RTK 1 SAT HD" tvg-logo="" group-title="Shqipëtare",ALB: RTK 1 SAT HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/213019
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTK 1" tvg-logo="" group-title="Shqipëtare",ALB: RTK 1
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180643
-#EXTINF:-1 tvg-ID="rtk.al" tvg-name="ALB: RTK 1 4K" tvg-logo="" group-title="Shqipëtare",ALB: RTK 1 4K
+#EXTINF:-1 tvg-id="rtk.al" tvg-name="RTK 1 ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 1 ⁴ᴷ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73125
-#EXTINF:-1 tvg-ID="RTK1.xk" tvg-name="ALB: RTK 1 HD" tvg-logo="" group-title="Shqipëtare",ALB: RTK 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/592
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTK 2" tvg-logo="" group-title="Shqipëtare",ALB: RTK 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9479
-#EXTINF:-1 tvg-ID="rtk.al" tvg-name="ALB: RTK 3" tvg-logo="" group-title="Shqipëtare",ALB: RTK 3
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9480
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTK 4" tvg-logo="" group-title="Shqipëtare",ALB: RTK 4
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/47846
-#EXTINF:-1 tvg-ID="klankosova.al" tvg-name="ALB: Klan Kosova SD" tvg-logo="" group-title="Shqipëtare",ALB: Klan Kosova SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/595
-#EXTINF:-1 tvg-ID="klankosova.al" tvg-name="ALB: Klan Kosova 4K" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/klan-kosova-al.png" group-title="Shqipëtare",ALB: Klan Kosova 4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73128
-#EXTINF:-1 tvg-ID="klankosova.al" tvg-name="ALB: Klan Kosova HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/klan-kosova-al.png" group-title="Shqipëtare",ALB: Klan Kosova HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9542
-#EXTINF:-1 tvg-ID="ktv.al" tvg-name="ALB: KTV  FHD" tvg-logo="" group-title="Shqipëtare",ALB: KTV  FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2185
-#EXTINF:-1 tvg-ID="ktv.al" tvg-name="ALB: KTV HD" tvg-logo="" group-title="Shqipëtare",ALB: KTV HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11525
-#EXTINF:-1 tvg-ID="rtv21.al" tvg-name="ALB: RTV 21 FHD" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2190
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV 21 SD" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180645
-#EXTINF:-1 tvg-ID="rtv21.al" tvg-name="ALB: RTV 21  4K" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21  4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73127
-#EXTINF:-1 tvg-ID="rtv21.al" tvg-name="ALB: RTV 21 HD" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1297
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: T7 FHD" tvg-logo="" group-title="Shqipëtare",ALB: T7 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11545
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: T7   4K" tvg-logo="" group-title="Shqipëtare",ALB: T7   4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73130
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: T7 HD" tvg-logo="" group-title="Shqipëtare",ALB: T7 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44130
-#EXTINF:-1 tvg-ID="tvdukagjini.al" tvg-name="ALB: TV Dukagjini FHD" tvg-logo="" group-title="Shqipëtare",ALB: TV Dukagjini FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9551
-#EXTINF:-1 tvg-ID="tvdukagjini.al" tvg-name="ALB: TV Dukagjini   4K" tvg-logo="" group-title="Shqipëtare",ALB: TV Dukagjini   4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73129
-#EXTINF:-1 tvg-ID="tvdukagjini.al" tvg-name="ALB: TV Dukagjini HD" tvg-logo="" group-title="Shqipëtare",ALB: TV Dukagjini HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12598
-#EXTINF:-1 tvg-ID="rrokum.al" tvg-name="ALB: Kanal 10" tvg-logo="" group-title="Shqipëtare",ALB: Kanal 10
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/604
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ATV HD" tvg-logo="" group-title="Shqipëtare",ALB: ATV HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11555
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ATV SD" tvg-logo="" group-title="Shqipëtare",ALB: ATV SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180618
-#EXTINF:-1 tvg-ID="alsatm.al" tvg-name="ALB: Alsat M" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/alsat_m.png" group-title="Shqipëtare",ALB: Alsat M
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3196
-#EXTINF:-1 tvg-ID="alsatm.al" tvg-name="ALB: Alsat M 4K" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/alsat_m.png" group-title="Shqipëtare",ALB: Alsat M 4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/29383
-#EXTINF:-1 tvg-ID="alsatm.al" tvg-name="ALB: Alsat M HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/alsat_m.png" group-title="Shqipëtare",ALB: Alsat M HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9526
-#EXTINF:-1 tvg-ID="topchannel.al" tvg-name="ALB: Top Channel HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/top-channel-al.png" group-title="Shqipëtare",ALB: Top Channel HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/601
-#EXTINF:-1 tvg-ID="topchannel.al" tvg-name="ALB: Top Channel SD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/top-channel-al.png" group-title="Shqipëtare",ALB: Top Channel SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11447
-#EXTINF:-1 tvg-ID="klanplus.al" tvg-name="ALB: Klan Plus SD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/klan_al_tv_plus.png" group-title="Shqipëtare",ALB: Klan Plus SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9541
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Plus HD" tvg-logo="" group-title="Shqipëtare",ALB: Plus HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2215
-#EXTINF:-1 tvg-ID="klanplus.al" tvg-name="ALB: Klan Plus HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/klan_al_tv_plus.png" group-title="Shqipëtare",ALB: Klan Plus HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12594
-#EXTINF:-1 tvg-ID="vizionplus.al" tvg-name="ALB: Vizion Plus HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/vv/vizion-plus-al.png" group-title="Shqipëtare",ALB: Vizion Plus HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2177
-#EXTINF:-1 tvg-ID="vizionplus.al" tvg-name="ALB: Vizion Plus   4K" tvg-logo="https://www.lyngsat-logo.com/logo/tv/vv/vizion-plus-al.png" group-title="Shqipëtare",ALB: Vizion Plus   4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73132
-#EXTINF:-1 tvg-ID="rtv21m.al" tvg-name="ALB: RTV 21 Maqedonia" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21 Maqedonia
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11526
-#EXTINF:-1 tvg-ID="firstchannel.al" tvg-name="ALB: First Channel HD" tvg-logo="" group-title="Shqipëtare",ALB: First Channel HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9544
-#EXTINF:-1 tvg-ID="rtsh1.al" tvg-name="ALB: RTSH 1 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-1-al.svg" group-title="Shqipëtare",ALB: RTSH 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1839
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTSH SAT" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-satelit-al.png" group-title="Shqipëtare",ALB: RTSH SAT
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1300
-#EXTINF:-1 tvg-ID="rtsh2.al" tvg-name="ALB: RTSH 2 HD" tvg-logo="" group-title="Shqipëtare",ALB: RTSH 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44131
-#EXTINF:-1 tvg-ID="rtsh3.al" tvg-name="ALB: RTSH 3" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-3-al.svg" group-title="Shqipëtare",ALB: RTSH 3
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44132
-#EXTINF:-1 tvg-ID="rtshfilm.al" tvg-name="ALB: RTSH FILM" tvg-logo="" group-title="Filma",ALB: RTSH FILM
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11548
-#EXTINF:-1 tvg-ID="rtshplus.al" tvg-name="ALB: RTSH plus" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-plus-al.svg" group-title="Shqipëtare",ALB: RTSH plus
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44134
-#EXTINF:-1 tvg-ID="rtshshqip.al" tvg-name="ALB: RTSH Shqip" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-shqip-al.svg" group-title="Shqipëtare",ALB: RTSH Shqip
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44133
-#EXTINF:-1 tvg-ID="rtshmuzikë.al" tvg-name="ALB: Rtsh Muzike" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-muzike-al.svg" group-title="Muzikë",ALB: Rtsh Muzike
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2188
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Top News HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/top_news.png" group-title="Lajme News 24H",ALB: Top News HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/606
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Abc News HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/aa/abc-news-al.png" group-title="Lajme News 24H",ALB: Abc News HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2179
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Scan TV" tvg-logo="" group-title="Lajme News 24H",ALB: Scan TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180647
-#EXTINF:-1 tvg-ID="rtsh24.al" tvg-name="ALB: RTSH 24 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-24-al.svg" group-title="Lajme News 24H",ALB: RTSH 24 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/278142
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: News 24" tvg-logo="https://www.lyngsat-logo.com/logo/tv/nn/news24_al.png" group-title="Lajme News 24H",ALB: News 24
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1863
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Report Tv" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/report-tv-al.png" group-title="Lajme News 24H",ALB: Report Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1306
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Ora News" tvg-logo="https://www.lyngsat-logo.com/logo/tv/oo/ora-news-al.png" group-title="Lajme News 24H",ALB: Ora News
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2178
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: FAX NEWS" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ff/fax-news-al.png" group-title="Lajme News 24H",ALB: FAX NEWS
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15572
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Euronews Albania" tvg-logo="http://arsenal.streamtv.to:8080/liverpoolarsenal/DYop0q3kqNX2cyZS6/82795" group-title="Lajme News 24H",ALB: Euronews Albania
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180434
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: A2  CNN" tvg-logo="http://arsenal-london001.dynamic-dns.net/pikon/Scandinav-Ilhan/55/CNN.png" group-title="Lajme News 24H",ALB: A2  CNN
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9549
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TV Dielli" tvg-logo="" group-title="Shqipëtare",ALB: TV Dielli
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11450
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TV Besa" tvg-logo="" group-title="Shqipëtare",ALB: TV Besa
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12577
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Zjarr Tv" tvg-logo="https://www.lyngsat-logo.com/logo/tv/zz/zjarr-tv-al.png" group-title="Shqipëtare",ALB: Zjarr Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1873
-#EXTINF:-1 tvg-ID="bangbang.al" tvg-name="ALB: Bang Bang" tvg-logo="https://www.lyngsat-logo.com/logo/tv/bb/bang_bang.png" group-title="Fëmijët",ALB: Bang Bang
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/617
-#EXTINF:-1 tvg-ID="cufotv.al" tvg-name="ALB: Cufo" tvg-logo="https://www.lyngsat-logo.com/logo/tv/cc/cufo_tv.png" group-title="Fëmijët",ALB: Cufo
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/616
-#EXTINF:-1 tvg-ID="tringtring.al" tvg-name="ALB: Tring Tring sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_tring.png" group-title="Fëmijët",ALB: Tring Tring sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/619
-#EXTINF:-1 tvg-ID="tringtring.al" tvg-name="ALB:   Tring Tring" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_tring.png" group-title="Fëmijët",ALB:   Tring Tring
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9511
-#EXTINF:-1 tvg-ID="tringkids.al" tvg-name="ALB: Tring Kids" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring-kids-al.png" group-title="Fëmijët",ALB: Tring Kids
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11553
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Kids" tvg-logo="" group-title="Fëmijët",ALB: X Kids
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15581
-#EXTINF:-1 tvg-ID="tiptv.al" tvg-name="ALB: TIP TV HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tip_tv_al.png" group-title="Fëmijët",ALB: TIP TV HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/248
-#EXTINF:-1 tvg-ID="tiptv.al" tvg-name="ALB:  Tip TV sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tip_tv_al.png" group-title="Fëmijët",ALB:  Tip TV sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9528
-#EXTINF:-1 tvg-ID="rtshfemijë.al" tvg-name="ALB: RTSH Femije" tvg-logo="" group-title="Fëmijët",ALB: RTSH Femije
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44136
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Baby Tv" tvg-logo="" group-title="Fëmijët",ALB: Baby Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2211
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: MAX HD" tvg-logo="" group-title="Filma",ALB: MAX HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180633
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Film Hits FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_hits.png" group-title="Filma",ALB: Film Hits FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/637
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Film Hits" tvg-logo="" group-title="Filma",ALB: Film Hits
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11543
-#EXTINF:-1 tvg-ID="FilmAksion.al" tvg-name="ALB: Film Aksion HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_aksion.png" group-title="Filma",ALB: Film Aksion HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/634
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: FILM AKTION" tvg-logo="" group-title="Filma",ALB: FILM AKTION
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3322
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sky Aksion" tvg-logo="" group-title="Filma",ALB: Sky Aksion
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9494
-#EXTINF:-1 tvg-ID="tvarta.al" tvg-name="ALB: Tring Aksion" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_action.png" group-title="Filma",ALB: Tring Aksion
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12604
-#EXTINF:-1 tvg-ID="FilmThriller.al" tvg-name="ALB: Film Thriller" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_thriller.png" group-title="Filma",ALB: Film Thriller
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/631
-#EXTINF:-1 tvg-ID="filmkomedi.al" tvg-name="ALB: Film Komedi" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_komedi.png" group-title="Filma",ALB: Film Komedi
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/635
-#EXTINF:-1 tvg-ID="filmdrame.al" tvg-name="ALB: Film Drame" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_drame.png" group-title="Filma",ALB: Film Drame
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/632
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Film Autor" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_autor.png" group-title="Filma",ALB: Film Autor
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/633
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: T HD" tvg-logo="" group-title="Filma",ALB: T HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1295
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: T SD" tvg-logo="" group-title="Filma",ALB: T SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9529
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Kino 1 HD" tvg-logo="" group-title="Filma",ALB: Art Kino 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18242
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Kino 2 HD" tvg-logo="" group-title="Filma",ALB: Art Kino 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18243
-#EXTINF:-1 tvg-ID="tringsuper.al" tvg-name="ALB: Tring Super" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_super.png" group-title="Filma",ALB: Tring Super
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/643
-#EXTINF:-1 tvg-ID="tringsuper.al" tvg-name="ALB: Tring Super sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_super.png" group-title="Filma",ALB: Tring Super sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9512
-#EXTINF:-1 tvg-ID="tringfantazi.al" tvg-name="ALB: Tring Fantasy sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_fantasy.png" group-title="Filma",ALB: Tring Fantasy sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3320
-#EXTINF:-1 tvg-ID="tringfantazi.al" tvg-name="ALB: Tring Fantasy" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_fantasy.png" group-title="Filma",ALB: Tring Fantasy
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/646
-#EXTINF:-1 tvg-ID="tringlife.al" tvg-name="ALB: Tring Life" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_life.png" group-title="Filma",ALB: Tring Life
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/645
-#EXTINF:-1 tvg-ID="tringlife.al" tvg-name="ALB: Tring Life SD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_life.png" group-title="Filma",ALB: Tring Life SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9521
-#EXTINF:-1 tvg-ID="tringcomedy.al" tvg-name="ALB: Tring Comedy" tvg-logo="" group-title="Filma",ALB: Tring Comedy
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/644
-#EXTINF:-1 tvg-ID="tringcomedy.al" tvg-name="ALB: Tring Comedy sd" tvg-logo="" group-title="Filma",ALB: Tring Comedy sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9524
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sky Comedy" tvg-logo="" group-title="Filma",ALB: Sky Comedy
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9493
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Comedy HD" tvg-logo="" group-title="Filma",ALB: X Comedy HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15575
-#EXTINF:-1 tvg-ID="tringshqip.al" tvg-name="ALB: Tring Shqip" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_shqip.png" group-title="Filma",ALB: Tring Shqip
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/630
-#EXTINF:-1 tvg-ID="tringshqip.al" tvg-name="ALB: Tring Shqip sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_shqip.png" group-title="Filma",ALB: Tring Shqip sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9518
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sky Max" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/max-hd-al.png" group-title="Filma",ALB: Sky Max
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9489
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sky Drama" tvg-logo="" group-title="Filma",ALB: Sky Drama
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9492
-#EXTINF:-1 tvg-ID="3plus.al" tvg-name="ALB: Tring 3 sd" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Tring 3 sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2207
-#EXTINF:-1 tvg-ID="muse.al" tvg-name="ALB: TRING MUSE" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/muse_al.png" group-title="Seriale & Lifestyle",ALB: TRING MUSE
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/249
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Tring 3 rezerv" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Tring 3 rezerv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1302
-#EXTINF:-1 tvg-ID="smile.al" tvg-name="ALB: Tring Smile" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_smile.png" group-title="Filma",ALB: Tring Smile
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9517
-#EXTINF:-1 tvg-ID="Stinet.al" tvg-name="ALB: Stinet" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_stinet.png" group-title="Seriale & Lifestyle",ALB: Stinet
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/666
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Film Stinet" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Film Stinet
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3311
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sky Novela" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Sky Novela
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11535
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Doku 1 HD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Art Doku 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18240
-#EXTINF:-1 tvg-ID="exphistori.al" tvg-name="ALB: EXPLORER HISTORI" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_explorer_histori.png" group-title="Shkence & Histori & Natyrë",ALB: EXPLORER HISTORI
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/230
-#EXTINF:-1 tvg-ID="expnatyra.al" tvg-name="ALB: Explorer Natyre" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_explorer_natyra.png" group-title="Shkence & Histori & Natyrë",ALB: Explorer Natyre
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1848
-#EXTINF:-1 tvg-ID="expshkence.al" tvg-name="ALB: Explorer Shkenca" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_explorer_shkence.png" group-title="Shkence & Histori & Natyrë",ALB: Explorer Shkenca
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9545
-#EXTINF:-1 tvg-ID="tringplanet.al" tvg-name="ALB: Tring Planet sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_planet.png" group-title="Shkence & Histori & Natyrë",ALB: Tring Planet sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/625
-#EXTINF:-1 tvg-ID="tringplanet.al" tvg-name="ALB:  Tring Planet" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_planet.png" group-title="Shkence & Histori & Natyrë",ALB:  Tring Planet
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9519
-#EXTINF:-1 tvg-ID="tringworld.al" tvg-name="ALB: Tring World" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_world.png" group-title="Shkence & Histori & Natyrë",ALB: Tring World
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/627
-#EXTINF:-1 tvg-ID="tringworld.al" tvg-name="ALB:   Tring World sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_world.png" group-title="Shkence & Histori & Natyrë",ALB:   Tring World sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9510
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Tring History sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_history.png" group-title="Shkence & Histori & Natyrë",ALB: Tring History sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1849
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Tring History" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_history.png" group-title="Shkence & Histori & Natyrë",ALB: Tring History
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9522
-#EXTINF:-1 tvg-ID="living.al" tvg-name="ALB: Living" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ll/living-hd-al.png" group-title="Seriale & Lifestyle",ALB: Living
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9498
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Animal Planet HD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Animal Planet HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12582
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: 24 Kitchen" tvg-logo="" group-title="Seriale & Lifestyle",ALB: 24 Kitchen
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2204
-#EXTINF:-1 tvg-ID="foxcrime.al" tvg-name="ALB: Fox Crime" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Fox Crime
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1866
-#EXTINF:-1 tvg-ID="foxlife.al" tvg-name="ALB: FOX LIFE" tvg-logo="http://iptv.hopto.org:9705/live/1sn.ns1.name/arsenal/168.ts" group-title="Seriale & Lifestyle",ALB: FOX LIFE
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/244
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BB-AL 1 FermaHD" tvg-logo="" group-title="Seriale & Lifestyle",ALB: BB-AL 1 FermaHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/208068
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BB AL 2 -FermaHD" tvg-logo="" group-title="Seriale & Lifestyle",ALB: BB AL 2 -FermaHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/208069
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Seriale Turke HD" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Seriale Turke HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180648
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Seriale Turke SD" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Seriale Turke SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180649
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Fashion Box" tvg-logo="" group-title="Seriale & Lifestyle",ALB: Fashion Box
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/48505
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: My Music" tvg-logo="https://www.lyngsat-logo.com/logo/tv/mm/my-music-al.png" group-title="Muzikë",ALB: My Music
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2195
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BBF Music" tvg-logo="https://www.lyngsat-logo.com/logo/tv/bb/bbf-music-tv-al.png" group-title="Muzikë",ALB: BBF Music
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9547
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BBF" tvg-logo="" group-title="Muzikë",ALB: BBF
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2206
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ALB MUSIC FHD" tvg-logo="" group-title="Muzikë",ALB: ALB MUSIC FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11458
-#EXTINF:-1 tvg-ID="rtv21popullore.al" tvg-name="ALB: RTV 21 Popullore HD" tvg-logo="" group-title="Muzikë",ALB: RTV 21 Popullore HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3312
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: POPULLORE 21 HD" tvg-logo="" group-title="Muzikë",ALB: POPULLORE 21 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3496
-#EXTINF:-1 tvg-ID="rtv21popullore.al" tvg-name="ALB: RTV 21 Popullore" tvg-logo="" group-title="Muzikë",ALB: RTV 21 Popullore
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9537
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Melody.TV" tvg-logo="" group-title="Muzikë",ALB: Melody.TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180636
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Zico Tv" tvg-logo="" group-title="Muzikë",ALB: Zico Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9483
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Supersonic Tv" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/supersonic_tv_al.png" group-title="Muzikë",ALB: Supersonic Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1859
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV 21 MIX HD" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21 MIX HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2192
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Folk+" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ff/folk-plus-al.png" group-title="Muzikë",ALB: Folk+
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2205
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Folk" tvg-logo="" group-title="Muzikë",ALB: Super Folk
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1858
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Folk" tvg-logo="" group-title="Muzikë",ALB: Folk
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9543
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: STV Folk" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/stv-folk-al.png" group-title="Muzikë",ALB: STV Folk
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11484
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TV Sharri" tvg-logo="" group-title="Muzikë",ALB: TV Sharri
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/356750
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: MTV Kosova" tvg-logo="" group-title="Muzikë",ALB: MTV Kosova
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12593
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: First Kosova" tvg-logo="" group-title="Muzikë",ALB: First Kosova
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1299
-#EXTINF:-1 tvg-ID="rtv21.al" tvg-name="ALB: RTV 21 Plus HD" tvg-logo="" group-title="Muzikë",ALB: RTV 21 Plus HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3313
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV 21 Plus" tvg-logo="" group-title="Muzikë",ALB: RTV 21 Plus
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9538
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Alb swiss" tvg-logo="" group-title="Muzikë",ALB: Alb swiss
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17526
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Ballkanika" tvg-logo="" group-title="Muzikë",ALB: Ballkanika
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2186
-#EXTINF:-1 tvg-ID="tvarta.al" tvg-name="ALB: Elrodi" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ee/elrodi_tv_al.png" group-title="Muzikë",ALB: Elrodi
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/613
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Dasma" tvg-logo="" group-title="Muzikë",ALB: Dasma
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/670
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: A-Mol TV" tvg-logo="" group-title="Muzikë",ALB: A-Mol TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9507
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ATV TV FHD" tvg-logo="" group-title="Muzikë",ALB: ATV TV FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/66421
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV Islam" tvg-logo="" group-title="Fetare",ALB: RTV Islam
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9536
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Peace Tv" tvg-logo="" group-title="Fetare",ALB: Peace Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2203
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Medina Live" tvg-logo="" group-title="Fetare",ALB: Medina Live
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9540
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Mekka Live" tvg-logo="" group-title="Fetare",ALB: Mekka Live
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9539
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: PENDIMI HD" tvg-logo="" group-title="Fetare",ALB: PENDIMI HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43959
-# SPORT - SUPERSport 1-7
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 1 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport1_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 1 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/655
-#EXTINF:-1 tvg-ID="sport1.al" tvg-name="ALB: Super sport 1" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport1_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super sport 1
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11430
-#EXTINF:-1 tvg-ID="supersport2.al" tvg-name="ALB: Super Sport 2 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport2_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 2 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1324
-#EXTINF:-1 tvg-ID="sport2.al" tvg-name="ALB: Super Sport 2" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport2_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11431
-#EXTINF:-1 tvg-ID="sport2.al" tvg-name="ALB: Super Sport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180441
-#EXTINF:-1 tvg-ID="supersport3.al" tvg-name="ALB: Super Sport 3 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport3_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 3 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1325
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 3 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 3 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180612
-#EXTINF:-1 tvg-ID="supersport3.al" tvg-name="ALB: Super Sport 3 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport3_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 3 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11487
-#EXTINF:-1 tvg-ID="supersport4.al" tvg-name="ALB: Super Sport 4 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport4_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 4 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1326
-#EXTINF:-1 tvg-ID="sport4.al" tvg-name="ALB: Super Sport 4" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport4_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 4
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11489
-#EXTINF:-1 tvg-ID="sport4.al" tvg-name="ALB: Super Sport 4 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 4 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180443
-#EXTINF:-1 tvg-ID="supersport5.al" tvg-name="ALB: Super Sport 5 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport5_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 5 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1327
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 5 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 5 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180613
-#EXTINF:-1 tvg-ID="sport5.al" tvg-name="ALB: Super Sport 5 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 5 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180444
-#EXTINF:-1 tvg-ID="supersport6.al" tvg-name="ALB: Super Sport 6 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/supersport-6-al.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17524
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 6 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180614
-#EXTINF:-1 tvg-ID="sport6.al" tvg-name="ALB: Super Sport 6 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 6 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180445
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 7 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_supersport7_hd.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 7 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17525
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 7 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 7 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180446
-# Art Sport 1-6
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18245
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18246
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 3 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 3 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18247
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 4 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 4 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74292
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 5 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 5 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74293
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Art Sport 6 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Art Sport 6 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74294
-# Kujtesa Sport 1-4
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 1 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 1 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9501
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 2 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 2 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9500
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 3 FHD" tvg-logo="#http://123iptv.nl:88/live/nlines-skype/xzdfdggtery352645/11163.ts" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 3 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9499
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Kujtesa Sport 4 FHD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Kujtesa Sport 4 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/10844
-# Super Sport Kosova 1-2
-#EXTINF:-1 tvg-ID="supersportkosova1.al" tvg-name="ALB: Super Sport Kosova 1" tvg-logo="http://s1.finoip.com:20000/live/nlineswithreshareforsaleALB/jdNysyxR41/11486.ts" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 1
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9535
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport Kosova 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1860
-#EXTINF:-1 tvg-ID="supersportkosova2.al" tvg-name="ALB: Super Sport Kosova 2" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9534
-#EXTINF:-1 tvg-ID="supersportkosova2.al" tvg-name="ALB: Super Sport Kosova 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1861
-# Tring Sport 1-4
-#EXTINF:-1 tvg-ID="tringsport1.al" tvg-name="ALB: Tring Sport 1 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_1.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1328
-#EXTINF:-1 tvg-ID="tringsport1.al" tvg-name="ALB: Tring Sport 1 sd" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_1.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 1 sd
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/661
-#EXTINF:-1 tvg-ID="tringsport2.al" tvg-name="ALB: Tring Sport 2 HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_2.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1329
-#EXTINF:-1 tvg-ID="tringsport2.al" tvg-name="ALB: Tring Sport 2" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_2.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/662
-#EXTINF:-1 tvg-ID="tringsport3.al" tvg-name="ALB: Tring Sport 3 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 3 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1330
-#EXTINF:-1 tvg-ID="tringsport3.al" tvg-name="ALB: Tring Sport 3" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 3
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/663
-#EXTINF:-1 tvg-ID="tringsport4.al" tvg-name="ALB: Tring Sport 4 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 4 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1331
-#EXTINF:-1 tvg-ID="tringsport4.al" tvg-name="ALB: Tring Sport 4" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport 4
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/664
-# News dhe sporte të tjera
-#EXTINF:-1 tvg-ID="tringsportnews.al" tvg-name="ALB: Tring Sport News" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_news.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Tring Sport News
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2219
-#EXTINF:-1 tvg-ID="tringsportnews.al" tvg-name="ALB: TRING SPORT NEWS HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/tring_al_sport_news.png" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: TRING SPORT NEWS HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/200
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport 1 News" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport 1 News
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1323
-#EXTINF:-1 tvg-ID="eurosport.al" tvg-name="ALB: Eurosport 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45549
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 1 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 1 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180609
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45541
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 2 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 2 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180610
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Rtsh Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-sport-al.svg" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Rtsh Sport
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2189
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: FightBox SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: FightBox SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180611
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Rtsh Sport" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-sport-al.svg" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Rtsh Sport
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2189
-#EXTINF:-1 tvg-ID="" tvg-name="ALB:  ATV 4K" tvg-logo="" group-title="Shqipëtare",ALB:  ATV 4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73291
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Discovery Channel" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Discovery Channel
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12583
-#EXTINF:-1 tvg-ID="topchannel.al" tvg-name="ALB: Top Channel  4K" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/top-channel-al.png" group-title="Shqipëtare",ALB: Top Channel  4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73131
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Klan TV SD" tvg-logo="" group-title="Shqipëtare",ALB: Klan TV SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180632
-#EXTINF:-1 tvg-ID="klantv.al" tvg-name="ALB: Klan HD" tvg-logo="" group-title="Shqipëtare",ALB: Klan HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2176
-#EXTINF:-1 tvg-ID="klantv.al" tvg-name="ALB: Klan FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/klan_al_tv_hd.png" group-title="Shqipëtare",ALB: Klan FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/599
-#EXTINF:-1 tvg-ID="rtk.al" tvg-name="ALB: RTK 1 FHD" tvg-logo="" group-title="Shqipëtare",ALB: RTK 1 FHD
+#EXTINF:-1 tvg-id="rtk.al" tvg-name="RTK 1 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 1 ᶠᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11457
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: KTV  4K" tvg-logo="" group-title="Shqipëtare",ALB: KTV  4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73126
-#EXTINF:-1 tvg-ID="firstchannel.al" tvg-name="ALB: First Channel" tvg-logo="" group-title="Shqipëtare",ALB: First Channel
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/50685
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV 21 Macedonia" tvg-logo="" group-title="Shqipëtare",ALB: RTV 21 Macedonia
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1298
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Klan Macedonia" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/klan-macedonia-al-mk.png" group-title="Shqipëtare",ALB: Klan Macedonia
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11459
-#EXTINF:-1 tvg-ID="rtsh24.al" tvg-name="ALB: RTSH 24 FHD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/rr/rtsh-24-al.svg" group-title="Lajme News 24H",ALB: RTSH 24 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44135
-#EXTINF:-1 tvg-ID="oranews.al" tvg-name="ALB: RTV Ora HD" tvg-logo="" group-title="Shqipëtare",ALB: RTV Ora HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180431
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Tv Koha" tvg-logo="" group-title="Shqipëtare",ALB: Tv Koha
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1850
-#EXTINF:-1 tvg-ID="rtshkorça.al" tvg-name="ALB: RTSH Korca" tvg-logo="" group-title="Shqipëtare",ALB: RTSH Korca
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9504
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV Ora SD" tvg-logo="" group-title="Shqipëtare",ALB: RTV Ora SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180646
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ABC News SD" tvg-logo="" group-title="Lajme News 24H",ALB: ABC News SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180616
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: A2 CNN HD" tvg-logo="http://arsenal-london001.dynamic-dns.net/pikon/Scandinav-Ilhan/55/CNN.png" group-title="Lajme News 24H",ALB: A2 CNN HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180432
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: kanali 7" tvg-logo="https://www.lyngsat-logo.com/logo/tv/kk/kanali-7-al.png" group-title="Lajme News 24H",ALB: kanali 7
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11461
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Syri Blue" tvg-logo="" group-title="Lajme News 24H",ALB: Syri Blue
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11552
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Arta TV FHD" tvg-logo="" group-title="Shqipëtare",ALB: Arta TV FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9548
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: DIASPORA TV" tvg-logo="" group-title="Shqipëtare",ALB: DIASPORA TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44138
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Drita TV" tvg-logo="" group-title="Shqipëtare",ALB: Drita TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/13660
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: MAX SD" tvg-logo="" group-title="Filma",ALB: MAX SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180634
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Film Hits HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_film_hits.png" group-title="Filma",ALB: Film Hits HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/636
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Film Aksion SD" tvg-logo="" group-title="Filma",ALB: Film Aksion SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180624
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Animal Planet SD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Animal Planet SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180617
-#EXTINF:-1 tvg-ID="eurosport.al" tvg-name="ALB: Eurosport 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45549
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 1 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 1 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180609
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45541
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Eurosport 2 SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Eurosport 2 SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180610
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Nickelodeon" tvg-logo="" group-title="Fëmijët",ALB: Nickelodeon
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180639
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Nicktoons" tvg-logo="" group-title="Fëmijët",ALB: Nicktoons
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180640
-#EXTINF:-1 tvg-ID="juniortv.al" tvg-name="ALB: Junior" tvg-logo="https://www.lyngsat-logo.com/logo/tv/dd/digit_alb_junior_tv.png" group-title="Fëmijët",ALB: Junior
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2210
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sofia" tvg-logo="" group-title="Fëmijët",ALB: Sofia
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/618
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Boomerang" tvg-logo="" group-title="Fëmijët",ALB: Boomerang
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9506
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Cartoon Network" tvg-logo="http://arsenal-london001.dynamic-dns.net/pikon/Scandinav-Ilhan/55/Cartoon%20Network.png" group-title="Fëmijët",ALB: Cartoon Network
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9505
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: FOX" tvg-logo="" group-title="Fëmijët",ALB: FOX
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180626
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: RTV21 Junior" tvg-logo="" group-title="Fëmijët",ALB: RTV21 Junior
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11533
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Tom and Jerry HD" tvg-logo="" group-title="Fëmijët",ALB: Tom and Jerry HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45570
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: FightBox SD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: FightBox SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180611
-#EXTINF:-1 tvg-ID="supersportkosova2.al" tvg-name="ALB: Super Sport Kosova 2 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 2 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1861
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Super Sport Kosova 1 HD" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 1 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1860
-#EXTINF:-1 tvg-ID="supersportkosova1.al" tvg-name="ALB: Super Sport Kosova 1" tvg-logo="http://s1.finoip.com:20000/live/nlineswithreshareforsaleALB/jdNysyxR41/11486.ts" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 1
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9535
-#EXTINF:-1 tvg-ID="supersportkosova2.al" tvg-name="ALB: Super Sport Kosova 2" tvg-logo="" group-title="World Sport ᵛⁱᵖ ⁴ᴷ ᴴᴰ",ALB: Super Sport Kosova 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9534
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Discovery ID HD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Discovery ID HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180437
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Discovery ID SD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Discovery ID SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180619
-#EXTINF:-1 tvg-ID="nationalgeographic.al" tvg-name="ALB: National Geographic Channel HD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: National Geographic Channel HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3310
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TRAVEL" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: TRAVEL
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/232
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Nat Geo SD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Nat Geo SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180638
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Travel HD" tvg-logo="" group-title="Shkence & Histori & Natyrë",ALB: Travel HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180435
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ROMA TV" tvg-logo="" group-title="Shqipëtare",ALB: ROMA TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/38358
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Mitrovica Tv" tvg-logo="" group-title="Shqipëtare",ALB: Mitrovica Tv
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/170839
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Fontana" tvg-logo="" group-title="Shqipëtare",ALB: Fontana
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11453
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TV OPINION" tvg-logo="" group-title="Shqipëtare",ALB: TV OPINION
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11440
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Star Plus Shkoder HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/ss/star_plus_al.png" group-title="Shqipëtare",ALB: Star Plus Shkoder HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/39552
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Star Plus TV" tvg-logo="" group-title="Shqipëtare",ALB: Star Plus TV
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180650
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Syri Vision" tvg-logo="" group-title="Shqipëtare",ALB: Syri Vision
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11540
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BIG Brother Kosova 1" tvg-logo="" group-title="Shqipëtare",ALB: BIG Brother Kosova 1
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/29381
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BIG Brother Kosova 2" tvg-logo="" group-title="Shqipëtare",ALB: BIG Brother Kosova 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180427
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Big Brother ALBANIA  1 4K" tvg-logo="" group-title="Shqipëtare",ALB: Big Brother ALBANIA  1 4K
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/121821
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Big Brother Albania  2 4k" tvg-logo="" group-title="Shqipëtare",ALB: Big Brother Albania  2 4k
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/121822
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Big Brother VIP Kosova  1 FHD" tvg-logo="" group-title="Shqipëtare",ALB: Big Brother VIP Kosova  1 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/86142
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TeVe 1HD" tvg-logo="https://www.lyngsat-logo.com/logo/tv/tt/teve-1-al.png" group-title="Shqipëtare",ALB: TeVe 1HD
+#EXTINF:-1 tvg-id="RTK1.xk" tvg-name="RTK 1 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/592
+#EXTINF:-1 tvg-id="rtk.al" tvg-name="RTK 1 ˢᴬᵀ ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 1 ˢᴬᵀ ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/213019
+#EXTINF:-1 tvg-id="" tvg-name="RTK 1" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 1
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180643
+#EXTINF:-1 tvg-id="rtk.al" tvg-name="RTK 1 Backup" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 1 Backup
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/5336
+#EXTINF:-1 tvg-id="rtv21.al" tvg-name="RTV 21 ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTV 21 ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73127
+#EXTINF:-1 tvg-id="rtv21.al" tvg-name="RTV 21 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTV 21 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2190
+#EXTINF:-1 tvg-id="rtv21.al" tvg-name="RTV 21 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTV 21 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1297
+#EXTINF:-1 tvg-id="" tvg-name="RTV 21 ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTV 21 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180645
+#EXTINF:-1 tvg-id="klankosova.al" tvg-name="Klan Kosova ⁴ᴷ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Kosova ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73128
+#EXTINF:-1 tvg-id="klankosova.al" tvg-name="Klan Kosova ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Kosova ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9542
+#EXTINF:-1 tvg-id="klankosova.al" tvg-name="Klan Kosova ˢᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Kosova ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/595
+#EXTINF:-1 tvg-id="" tvg-name="T7 ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=gazetaexpress.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",T7 ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73130
+#EXTINF:-1 tvg-id="" tvg-name="T7 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=gazetaexpress.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",T7 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11545
+#EXTINF:-1 tvg-id="" tvg-name="T7 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=gazetaexpress.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",T7 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44130
+#EXTINF:-1 tvg-id="" tvg-name="ATV ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=atvlive.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",ATV ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73291
+#EXTINF:-1 tvg-id="" tvg-name="ATV ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=atvlive.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",ATV ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/66421
+#EXTINF:-1 tvg-id="" tvg-name="ATV ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=atvlive.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",ATV ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11555
+#EXTINF:-1 tvg-id="" tvg-name="ATV ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=atvlive.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",ATV ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180618
+#EXTINF:-1 tvg-id="" tvg-name="TeVe 1 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=teve1.info&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",TeVe 1 ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73817
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Big Brother VIP Albania 1 FHD" tvg-logo="" group-title="Shqipëtare",ALB: Big Brother VIP Albania 1 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/197356
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Big Brother VIP 5 Albania 2 FHD" tvg-logo="" group-title="Shqipëtare",ALB: Big Brother VIP 5 Albania 2 FHD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/197357
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: BIG Brother VIP Kosova  2 HD" tvg-logo="" group-title="Shqipëtare",ALB: BIG Brother VIP Kosova  2 HD
+#EXTINF:-1 tvg-id="" tvg-name="KTV ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=koha.net&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",KTV ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73126
+#EXTINF:-1 tvg-id="ktv.al" tvg-name="KTV ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=koha.net&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",KTV ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2185
+#EXTINF:-1 tvg-id="ktv.al" tvg-name="KTV ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=koha.net&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",KTV ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11525
+#EXTINF:-1 tvg-id="tvdukagjini.al" tvg-name="TV Dukagjini ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=dukagjini.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",TV Dukagjini ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73129
+#EXTINF:-1 tvg-id="tvdukagjini.al" tvg-name="TV Dukagjini ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=dukagjini.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",TV Dukagjini ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9551
+#EXTINF:-1 tvg-id="tvdukagjini.al" tvg-name="TV Dukagjini ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=dukagjini.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",TV Dukagjini ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12598
+#EXTINF:-1 tvg-id="rrokum.al" tvg-name="Kanal 10" tvg-logo="https://www.google.com/s2/favicons?domain=kanal10.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Kanal 10
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/604
+#EXTINF:-1 tvg-id="" tvg-name="RTK 2" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9479
+#EXTINF:-1 tvg-id="rtk.al" tvg-name="RTK 3" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 3
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9480
+#EXTINF:-1 tvg-id="" tvg-name="RTK 4" tvg-logo="https://www.google.com/s2/favicons?domain=rtklive.com&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTK 4
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/47846
+#EXTINF:-1 tvg-id="firstchannel.al" tvg-name="First Channel ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=First%20Channel&size=256&background=991B1B&color=FFD700&bold=true&rounded=true&length=2&format=png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",First Channel ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9544
+#EXTINF:-1 tvg-id="firstchannel.al" tvg-name="First Channel" tvg-logo="https://ui-avatars.com/api/?name=First%20Channel&size=256&background=991B1B&color=FFD700&bold=true&rounded=true&length=2&format=png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",First Channel
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/50685
+#EXTINF:-1 tvg-id="" tvg-name="Syri Vision" tvg-logo="https://ui-avatars.com/api/?name=Syri%20Vision&size=256&background=991B1B&color=FFD700&bold=true&rounded=true&length=2&format=png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Syri Vision
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11540
+#EXTINF:-1 tvg-id="topchannel.al" tvg-name="Top Channel ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Top Channel ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73131
+#EXTINF:-1 tvg-id="topchannel.al" tvg-name="Top Channel ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Top Channel ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/601
+#EXTINF:-1 tvg-id="topchannel.al" tvg-name="Top Channel ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Top Channel ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11447
+#EXTINF:-1 tvg-id="klantv.al" tvg-name="Klan ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/599
+#EXTINF:-1 tvg-id="klantv.al" tvg-name="Klan ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2176
+#EXTINF:-1 tvg-id="" tvg-name="Klan ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180632
+#EXTINF:-1 tvg-id="klanplus.al" tvg-name="Klan Plus ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Plus ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12594
+#EXTINF:-1 tvg-id="klanplus.al" tvg-name="Klan Plus ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Plus ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9541
+#EXTINF:-1 tvg-id="vizionplus.al" tvg-name="Vizion Plus ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=vizionplus.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Vizion Plus ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/73132
+#EXTINF:-1 tvg-id="vizionplus.al" tvg-name="Vizion Plus ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=vizionplus.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Vizion Plus ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2177
+#EXTINF:-1 tvg-id="rtsh1.al" tvg-name="RTSH 1 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1839
+#EXTINF:-1 tvg-id="rtsh2.al" tvg-name="RTSH 2 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44131
+#EXTINF:-1 tvg-id="rtsh3.al" tvg-name="RTSH 3" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH 3
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44132
+#EXTINF:-1 tvg-id="rtshplus.al" tvg-name="RTSH Plus" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH Plus
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44134
+#EXTINF:-1 tvg-id="rtshshqip.al" tvg-name="RTSH Shqip" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH Shqip
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44133
+#EXTINF:-1 tvg-id="" tvg-name="RTSH SAT" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH SAT
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1300
+#EXTINF:-1 tvg-id="rtshkorça.al" tvg-name="RTSH Korça" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTSH Korça
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9504
+#EXTINF:-1 tvg-id="" tvg-name="Star Plus Shkodër ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Star%20Plus%20Shkod%C3%ABr&size=256&background=991B1B&color=FFD700&bold=true&rounded=true&length=2&format=png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Star Plus Shkodër ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/39552
+#EXTINF:-1 tvg-id="" tvg-name="Star Plus TV" tvg-logo="https://ui-avatars.com/api/?name=Star%20Plus%20TV&size=256&background=991B1B&color=FFD700&bold=true&rounded=true&length=2&format=png" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Star Plus TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180650
+#EXTINF:-1 tvg-id="alsatm.al" tvg-name="Alsat M ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=alsat.mk&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Alsat M ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/29383
+#EXTINF:-1 tvg-id="alsatm.al" tvg-name="Alsat M ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=alsat.mk&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Alsat M ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9526
+#EXTINF:-1 tvg-id="alsatm.al" tvg-name="Alsat M" tvg-logo="https://www.google.com/s2/favicons?domain=alsat.mk&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Alsat M
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3196
+#EXTINF:-1 tvg-id="" tvg-name="Klan Macedonia" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Macedonia
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11459
+#EXTINF:-1 tvg-id="rtv21m.al" tvg-name="RTV 21 Maqedoni" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTV 21 Maqedoni
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11526
+#EXTINF:-1 tvg-id="" tvg-name="RTV 21 Maqedoni 2" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",RTV 21 Maqedoni 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1298
+#EXTINF:-1 tvg-id="" tvg-name="Klan Plus ᴴᴰ (Backup)" tvg-logo="https://www.google.com/s2/favicons?domain=tvklan.al&sz=256" group-title="🇽🇰🦅🇦🇱 ┃ KOSOVË & SHQIPËRI ⁴ᴷ",Klan Plus ᴴᴰ (Backup)
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2215
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother VIP Kosova 1 ᶠᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother VIP Kosova 1 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/86142
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother VIP Kosova 2 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother VIP Kosova 2 ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/188969
-#EXTINF:-1 tvg-ID="smile.al" tvg-name="ALB: Smile" tvg-logo="" group-title="Filma",ALB: Smile
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother Kosova 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother Kosova 1
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/29381
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother Kosova 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Klan_Kosova_logo_2017.svg/512px-Klan_Kosova_logo_2017.svg.png" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother Kosova 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180427
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother VIP Albania 1 ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother VIP Albania 1 ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/121821
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother VIP Albania 1 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother VIP Albania 1 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/197356
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother VIP Albania 2 ⁴ᴷ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother VIP Albania 2 ⁴ᴷ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/121822
+#EXTINF:-1 tvg-id="" tvg-name="Big Brother VIP Albania 2 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Big Brother VIP Albania 2 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/197357
+#EXTINF:-1 tvg-id="" tvg-name="Ferma VIP 1 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=vizionplus.tv&sz=256" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Ferma VIP 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/208068
+#EXTINF:-1 tvg-id="" tvg-name="Ferma VIP 2 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=vizionplus.tv&sz=256" group-title="👑 ┃ BIG BROTHER & FERMA ⁴ᴷ",Ferma VIP 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/208069
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 1 ᶠᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/cwxvau1592206077.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 1 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/655
+#EXTINF:-1 tvg-id="sport1.al" tvg-name="SuperSport 1" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/cwxvau1592206077.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 1
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11430
+#EXTINF:-1 tvg-id="supersport2.al" tvg-name="SuperSport 2 ᶠᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/60zt211592206089.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 2 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1324
+#EXTINF:-1 tvg-id="sport2.al" tvg-name="SuperSport 2 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/60zt211592206089.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180441
+#EXTINF:-1 tvg-id="sport2.al" tvg-name="SuperSport 2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/60zt211592206089.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11431
+#EXTINF:-1 tvg-id="supersport3.al" tvg-name="SuperSport 3 ᶠᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/d6ke6k1592206106.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 3 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1325
+#EXTINF:-1 tvg-id="supersport3.al" tvg-name="SuperSport 3 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/d6ke6k1592206106.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 3 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11487
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 3 ˢᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/d6ke6k1592206106.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 3 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180612
+#EXTINF:-1 tvg-id="supersport4.al" tvg-name="SuperSport 4 ᶠᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/SS4-Albania.jpg/revision/latest?cb=20160805103409" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 4 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1326
+#EXTINF:-1 tvg-id="sport4.al" tvg-name="SuperSport 4 ᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/SS4-Albania.jpg/revision/latest?cb=20160805103409" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 4 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180443
+#EXTINF:-1 tvg-id="sport4.al" tvg-name="SuperSport 4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/SS4-Albania.jpg/revision/latest?cb=20160805103409" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 4
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11489
+#EXTINF:-1 tvg-id="supersport5.al" tvg-name="SuperSport 5 ᶠᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ifubb71592206446.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 5 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1327
+#EXTINF:-1 tvg-id="sport5.al" tvg-name="SuperSport 5 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ifubb71592206446.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 5 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180444
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 5 ˢᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ifubb71592206446.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 5 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180613
+#EXTINF:-1 tvg-id="supersport6.al" tvg-name="SuperSport 6 ᶠᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/SS6-Albania.png/revision/latest?cb=20160806090754" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 6 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17524
+#EXTINF:-1 tvg-id="sport6.al" tvg-name="SuperSport 6 ᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/SS6-Albania.png/revision/latest?cb=20160806090754" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 6 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180445
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 6 ˢᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/SS6-Albania.png/revision/latest?cb=20160806090754" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 6 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180614
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 7 ᶠᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=SS7&size=256&background=0066B3&color=FFFFFF&bold=true&rounded=true&length=3&format=png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 7 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17525
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 7 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=SS7&size=256&background=0066B3&color=FFFFFF&bold=true&rounded=true&length=3&format=png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 7 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180446
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport 1 News" tvg-logo="https://ui-avatars.com/api/?name=SSN&size=256&background=0066B3&color=FFFFFF&bold=true&rounded=true&length=3&format=png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport 1 News
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1323
+#EXTINF:-1 tvg-id="" tvg-name="SuperSport Kosova 1 ᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/SS-Kosova-1.jpg/revision/latest?cb=20160806093232" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport Kosova 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1860
+#EXTINF:-1 tvg-id="supersportkosova1.al" tvg-name="SuperSport Kosova 1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/SS-Kosova-1.jpg/revision/latest?cb=20160806093232" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport Kosova 1
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9535
+#EXTINF:-1 tvg-id="supersportkosova2.al" tvg-name="SuperSport Kosova 2 ᴴᴰ" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/SS-Kosova-2.jpg/revision/latest?cb=20160806094802" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport Kosova 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1861
+#EXTINF:-1 tvg-id="supersportkosova2.al" tvg-name="SuperSport Kosova 2" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/92/SS-Kosova-2.jpg/revision/latest?cb=20160806094802" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",SuperSport Kosova 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9534
+#EXTINF:-1 tvg-id="" tvg-name="Art Sport 1 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/4jcpre1657031942.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Art Sport 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18245
+#EXTINF:-1 tvg-id="" tvg-name="Art Sport 2 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/fwbqic1657031982.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Art Sport 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18246
+#EXTINF:-1 tvg-id="" tvg-name="Art Sport 3 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/n5n1sd1657031998.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Art Sport 3 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18247
+#EXTINF:-1 tvg-id="" tvg-name="Art Sport 4 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo-artmotion.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Art Sport 4 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74292
+#EXTINF:-1 tvg-id="" tvg-name="Art Sport 5 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo-artmotion.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Art Sport 5 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74293
+#EXTINF:-1 tvg-id="" tvg-name="Art Sport 6 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo-artmotion.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Art Sport 6 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/74294
+#EXTINF:-1 tvg-id="" tvg-name="Kujtesa Sport 1 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=kujtesa.com&sz=256" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Kujtesa Sport 1 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9501
+#EXTINF:-1 tvg-id="" tvg-name="Kujtesa Sport 2 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=kujtesa.com&sz=256" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Kujtesa Sport 2 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9500
+#EXTINF:-1 tvg-id="" tvg-name="Kujtesa Sport 3 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=kujtesa.com&sz=256" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Kujtesa Sport 3 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9499
+#EXTINF:-1 tvg-id="" tvg-name="Kujtesa Sport 4 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=kujtesa.com&sz=256" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Kujtesa Sport 4 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/10844
+#EXTINF:-1 tvg-id="tringsport1.al" tvg-name="Tring Sport 1 ᴴᴰ" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1328
+#EXTINF:-1 tvg-id="tringsport1.al" tvg-name="Tring Sport 1 ˢᴰ" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 1 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/661
+#EXTINF:-1 tvg-id="tringsport2.al" tvg-name="Tring Sport 2 ᴴᴰ" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1329
+#EXTINF:-1 tvg-id="tringsport2.al" tvg-name="Tring Sport 2" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/662
+#EXTINF:-1 tvg-id="tringsport3.al" tvg-name="Tring Sport 3 ᴴᴰ" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 3 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1330
+#EXTINF:-1 tvg-id="tringsport3.al" tvg-name="Tring Sport 3" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 3
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/663
+#EXTINF:-1 tvg-id="tringsport4.al" tvg-name="Tring Sport 4 ᴴᴰ" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 4 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1331
+#EXTINF:-1 tvg-id="tringsport4.al" tvg-name="Tring Sport 4" tvg-logo="https://i.imgur.com/ZWh7YcI.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport 4
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/664
+#EXTINF:-1 tvg-id="tringsportnews.al" tvg-name="Tring Sport News ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/tvpvrv1462888142.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport News ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/200
+#EXTINF:-1 tvg-id="tringsportnews.al" tvg-name="Tring Sport News" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/tvpvrv1462888142.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Tring Sport News
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2219
+#EXTINF:-1 tvg-id="eurosport.al" tvg-name="Eurosport 1 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/Eurosport_1_UK.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Eurosport 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45549
+#EXTINF:-1 tvg-id="" tvg-name="Eurosport 1 ˢᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/Eurosport_1_UK.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Eurosport 1 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180609
+#EXTINF:-1 tvg-id="" tvg-name="Eurosport 2 ᴴᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/Eurosport_2_UK.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Eurosport 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45541
+#EXTINF:-1 tvg-id="" tvg-name="Eurosport 2 ˢᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/Eurosport_2_UK.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",Eurosport 2 ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180610
+#EXTINF:-1 tvg-id="" tvg-name="RTSH Sport" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/nfdq4d1630964082.png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",RTSH Sport
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2189
+#EXTINF:-1 tvg-id="" tvg-name="FightBox ˢᴰ" tvg-logo="https://ui-avatars.com/api/?name=FightBox&size=256&background=064E3B&color=FFD700&bold=true&rounded=true&length=2&format=png" group-title="⚽ ┃ SPORT VIP • LIVE ⁴ᴷ",FightBox ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180611
+#EXTINF:-1 tvg-id="" tvg-name="MAX ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",MAX ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180633
+#EXTINF:-1 tvg-id="" tvg-name="MAX ˢᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",MAX ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180634
+#EXTINF:-1 tvg-id="" tvg-name="Film Hits ᶠᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Hits ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/637
+#EXTINF:-1 tvg-id="" tvg-name="Film Hits ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Hits ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/636
+#EXTINF:-1 tvg-id="" tvg-name="Film Hits" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Hits
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11543
+#EXTINF:-1 tvg-id="FilmAksion.al" tvg-name="Film Aksion ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Aksion ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/634
+#EXTINF:-1 tvg-id="" tvg-name="Film Aksion" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Aksion
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3322
+#EXTINF:-1 tvg-id="" tvg-name="Film Aksion ˢᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Aksion ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180624
+#EXTINF:-1 tvg-id="FilmThriller.al" tvg-name="Film Thriller" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Thriller
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/631
+#EXTINF:-1 tvg-id="filmkomedi.al" tvg-name="Film Komedi" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Komedi
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/635
+#EXTINF:-1 tvg-id="filmdrame.al" tvg-name="Film Dramë" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Dramë
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/632
+#EXTINF:-1 tvg-id="" tvg-name="Film Autor" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Film Autor
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/633
+#EXTINF:-1 tvg-id="tringsuper.al" tvg-name="Tring Super" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/wusrqy1462888297.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Super
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/643
+#EXTINF:-1 tvg-id="tringsuper.al" tvg-name="Tring Super ˢᴰ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/wusrqy1462888297.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Super ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9512
+#EXTINF:-1 tvg-id="tvarta.al" tvg-name="Tring Aksion" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Aksion
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12604
+#EXTINF:-1 tvg-id="tringfantazi.al" tvg-name="Tring Fantasy" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Fantasy
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/646
+#EXTINF:-1 tvg-id="tringfantazi.al" tvg-name="Tring Fantasy ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Fantasy ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3320
+#EXTINF:-1 tvg-id="tringlife.al" tvg-name="Tring Life" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Life
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/645
+#EXTINF:-1 tvg-id="tringlife.al" tvg-name="Tring Life ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Life ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9521
+#EXTINF:-1 tvg-id="tringcomedy.al" tvg-name="Tring Comedy" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Comedy
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/644
+#EXTINF:-1 tvg-id="tringcomedy.al" tvg-name="Tring Comedy ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Comedy ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9524
+#EXTINF:-1 tvg-id="tringshqip.al" tvg-name="Tring Shqip" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Shqip
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/630
+#EXTINF:-1 tvg-id="tringshqip.al" tvg-name="Tring Shqip ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Shqip ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9518
+#EXTINF:-1 tvg-id="3plus.al" tvg-name="Tring 3+ ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring 3+ ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2207
+#EXTINF:-1 tvg-id="" tvg-name="Tring 3+ Backup" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring 3+ Backup
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1302
+#EXTINF:-1 tvg-id="muse.al" tvg-name="Tring Muse" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Muse
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/249
+#EXTINF:-1 tvg-id="smile.al" tvg-name="Tring Smile" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Tring Smile
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9517
+#EXTINF:-1 tvg-id="smile.al" tvg-name="Smile" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Smile
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/647
-#EXTINF:-1 tvg-ID="jolly.al" tvg-name="ALB: Jolly HD" tvg-logo="" group-title="Filma",ALB: Jolly HD
+#EXTINF:-1 tvg-id="jolly.al" tvg-name="Jolly ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Jolly ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2218
-#EXTINF:-1 tvg-ID="jolly.al" tvg-name="ALB: Jolly sd" tvg-logo="" group-title="Filma",ALB: Jolly sd
+#EXTINF:-1 tvg-id="jolly.al" tvg-name="Jolly ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Jolly ˢᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/641
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Sky Shkenc" tvg-logo="" group-title="Filma",ALB: Sky Shkenc
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9487
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Family HD" tvg-logo="" group-title="Filma",ALB: Family HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180429
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: Family SD" tvg-logo="" group-title="Filma",ALB: Family SD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180622
-#EXTINF:-1 tvg-ID="fox.al" tvg-name="ALB: FOX TV HD" tvg-logo="" group-title="Filma",ALB: FOX TV HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11546
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: ShqipTV Western HD" tvg-logo="" group-title="Filma",ALB: ShqipTV Western HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45547
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TELE one 3 HD" tvg-logo="" group-title="Filma",ALB: TELE one 3 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43935
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TELE one 4 HD" tvg-logo="" group-title="Filma",ALB: TELE one 4 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43936
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TELE one 5 HD" tvg-logo=" " group-title="Filma",ALB: TELE one 5 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43937
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: TELE one 6 HD" tvg-logo=" " group-title="Filma",ALB: TELE one 6 HD
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43938
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Gold 1" tvg-logo="" group-title="Filma",ALB: X Gold 1
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15569
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Gold 2" tvg-logo="" group-title="Filma",ALB: X Gold 2
-http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15570
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Premium 1 HD" tvg-logo="" group-title="Filma",ALB: X Premium 1 HD
+#EXTINF:-1 tvg-id="" tvg-name="Art Kino 1 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo-artmotion.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Art Kino 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18242
+#EXTINF:-1 tvg-id="" tvg-name="Art Kino 2 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo-artmotion.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",Art Kino 2 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18243
+#EXTINF:-1 tvg-id="rtshfilm.al" tvg-name="RTSH Film" tvg-logo="https://i.imgur.com/dvqV5C1.png" group-title="🎬 ┃ FILMA • DIGITALB & TRING ⁴ᴷ",RTSH Film
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11548
+#EXTINF:-1 tvg-id="" tvg-name="Sky Max" tvg-logo="https://ui-avatars.com/api/?name=Sky%20Max&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",Sky Max
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9489
+#EXTINF:-1 tvg-id="" tvg-name="Sky Aksion" tvg-logo="https://ui-avatars.com/api/?name=Sky%20Aksion&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",Sky Aksion
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9494
+#EXTINF:-1 tvg-id="" tvg-name="Sky Comedy" tvg-logo="https://ui-avatars.com/api/?name=Sky%20Comedy&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",Sky Comedy
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9493
+#EXTINF:-1 tvg-id="" tvg-name="Sky Drama" tvg-logo="https://ui-avatars.com/api/?name=Sky%20Drama&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",Sky Drama
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9492
+#EXTINF:-1 tvg-id="" tvg-name="Sky Novela" tvg-logo="https://ui-avatars.com/api/?name=Sky%20Novela&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",Sky Novela
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11535
+#EXTINF:-1 tvg-id="" tvg-name="X Premium 1 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=X%20Premium%201&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Premium 1 ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15585
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Premium 2 HD" tvg-logo="" group-title="Filma",ALB: X Premium 2 HD
+#EXTINF:-1 tvg-id="" tvg-name="X Premium 2 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=X%20Premium%202&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Premium 2 ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15586
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Premium 3 HD" tvg-logo="" group-title="Filma",ALB: X Premium 3 HD
+#EXTINF:-1 tvg-id="" tvg-name="X Premium 3 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=X%20Premium%203&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Premium 3 ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15587
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Romance HD" tvg-logo="" group-title="Filma",ALB: X Romance HD
+#EXTINF:-1 tvg-id="" tvg-name="X Gold 1" tvg-logo="https://ui-avatars.com/api/?name=X%20Gold%201&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Gold 1
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15569
+#EXTINF:-1 tvg-id="" tvg-name="X Gold 2" tvg-logo="https://ui-avatars.com/api/?name=X%20Gold%202&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Gold 2
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15570
+#EXTINF:-1 tvg-id="" tvg-name="X Comedy ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=X%20Comedy&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Comedy ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15575
+#EXTINF:-1 tvg-id="" tvg-name="X Romance ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=X%20Romance&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Romance ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15589
-#EXTINF:-1 tvg-ID="" tvg-name="ALB: X Western HD" tvg-logo="" group-title="Filma",ALB: X Western HD
+#EXTINF:-1 tvg-id="" tvg-name="X Western ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=X%20Western&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",X Western ᴴᴰ
 http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15593
+#EXTINF:-1 tvg-id="" tvg-name="ShqipTV Western ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=ShqipTV%20Western&size=256&background=1E1B4B&color=38BDF8&bold=true&rounded=true&length=2&format=png" group-title="🍿 ┃ FILMA • SKY & X-PREMIUM ᴴᴰ",ShqipTV Western ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45547
+#EXTINF:-1 tvg-id="" tvg-name="24 Kitchen" tvg-logo="https://www.google.com/s2/favicons?domain=24kitchen.nl&sz=256" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",24 Kitchen
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2204
+#EXTINF:-1 tvg-id="" tvg-name="Family ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Family&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Family ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180429
+#EXTINF:-1 tvg-id="" tvg-name="Family ˢᴰ" tvg-logo="https://ui-avatars.com/api/?name=Family&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Family ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180622
+#EXTINF:-1 tvg-id="" tvg-name="Fashion Box" tvg-logo="https://ui-avatars.com/api/?name=Fashion%20Box&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Fashion Box
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/48505
+#EXTINF:-1 tvg-id="" tvg-name="Film Stinët" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Film Stinët
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3311
+#EXTINF:-1 tvg-id="fox.al" tvg-name="FOX ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=fox.com&sz=256" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",FOX ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11546
+#EXTINF:-1 tvg-id="" tvg-name="FOX" tvg-logo="https://www.google.com/s2/favicons?domain=fox.com&sz=256" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",FOX
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180626
+#EXTINF:-1 tvg-id="foxcrime.al" tvg-name="Fox Crime" tvg-logo="https://www.google.com/s2/favicons?domain=fox.com&sz=256" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Fox Crime
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1866
+#EXTINF:-1 tvg-id="foxlife.al" tvg-name="FOX Life" tvg-logo="https://www.google.com/s2/favicons?domain=fox.com&sz=256" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",FOX Life
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/244
+#EXTINF:-1 tvg-id="living.al" tvg-name="Living" tvg-logo="https://www.google.com/s2/favicons?domain=living.al&sz=256" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Living
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9498
+#EXTINF:-1 tvg-id="" tvg-name="Seriale Turke ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Seriale%20Turke&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Seriale Turke ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180648
+#EXTINF:-1 tvg-id="" tvg-name="Seriale Turke ˢᴰ" tvg-logo="https://ui-avatars.com/api/?name=Seriale%20Turke&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Seriale Turke ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180649
+#EXTINF:-1 tvg-id="Stinet.al" tvg-name="Stinët" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",Stinët
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/666
+#EXTINF:-1 tvg-id="" tvg-name="T ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=T&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",T ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1295
+#EXTINF:-1 tvg-id="" tvg-name="T ˢᴰ" tvg-logo="https://ui-avatars.com/api/?name=T&size=256&background=4C1D95&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="📺 ┃ SERIALE & LIFESTYLE ᴴᴰ",T ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9529
+#EXTINF:-1 tvg-id="" tvg-name="Top News ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=top-channel.tv&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Top News ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/606
+#EXTINF:-1 tvg-id="" tvg-name="ABC News ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ABC_News_Albania_logo.png/512px-ABC_News_Albania_logo.png" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",ABC News ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2179
+#EXTINF:-1 tvg-id="" tvg-name="ABC News ˢᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/ABC_News_Albania_logo.png/512px-ABC_News_Albania_logo.png" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",ABC News ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180616
+#EXTINF:-1 tvg-id="" tvg-name="Euronews Albania" tvg-logo="https://www.google.com/s2/favicons?domain=euronews.al&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Euronews Albania
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180434
+#EXTINF:-1 tvg-id="" tvg-name="A2 CNN ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=a2news.com&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",A2 CNN ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180432
+#EXTINF:-1 tvg-id="" tvg-name="A2 CNN" tvg-logo="https://www.google.com/s2/favicons?domain=a2news.com&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",A2 CNN
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9549
+#EXTINF:-1 tvg-id="" tvg-name="News 24" tvg-logo="https://www.google.com/s2/favicons?domain=balkanweb.com&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",News 24
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1863
+#EXTINF:-1 tvg-id="" tvg-name="Report TV" tvg-logo="https://www.google.com/s2/favicons?domain=shqiptarja.com&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Report TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1306
+#EXTINF:-1 tvg-id="" tvg-name="Ora News" tvg-logo="https://www.google.com/s2/favicons?domain=oranews.tv&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Ora News
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2178
+#EXTINF:-1 tvg-id="oranews.al" tvg-name="RTV Ora ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=oranews.tv&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",RTV Ora ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180431
+#EXTINF:-1 tvg-id="" tvg-name="RTV Ora ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=oranews.tv&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",RTV Ora ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180646
+#EXTINF:-1 tvg-id="" tvg-name="Fax News" tvg-logo="https://ui-avatars.com/api/?name=Fax%20News&size=256&background=7F1D1D&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Fax News
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15572
+#EXTINF:-1 tvg-id="rtsh24.al" tvg-name="RTSH 24 ᶠᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",RTSH 24 ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44135
+#EXTINF:-1 tvg-id="rtsh24.al" tvg-name="RTSH 24 ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",RTSH 24 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/278142
+#EXTINF:-1 tvg-id="" tvg-name="Scan TV" tvg-logo="https://www.google.com/s2/favicons?domain=scantv.al&sz=256" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Scan TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180647
+#EXTINF:-1 tvg-id="" tvg-name="Kanali 7" tvg-logo="https://ui-avatars.com/api/?name=Kanali%207&size=256&background=7F1D1D&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Kanali 7
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11461
+#EXTINF:-1 tvg-id="" tvg-name="Zjarr TV" tvg-logo="https://ui-avatars.com/api/?name=Zjarr%20TV&size=256&background=7F1D1D&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",Zjarr TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1873
+#EXTINF:-1 tvg-id="" tvg-name="TV Opinion" tvg-logo="https://ui-avatars.com/api/?name=TV%20Opinion&size=256&background=7F1D1D&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="📰 ┃ LAJME • NEWS 24H ᴴᴰ",TV Opinion
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11440
+#EXTINF:-1 tvg-id="bangbang.al" tvg-name="Bang Bang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Bang Bang
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/617
+#EXTINF:-1 tvg-id="cufotv.al" tvg-name="Çufo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Çufo
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/616
+#EXTINF:-1 tvg-id="tringtring.al" tvg-name="Tring Tring" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Tring Tring
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9511
+#EXTINF:-1 tvg-id="tringtring.al" tvg-name="Tring Tring ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Tring Tring ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/619
+#EXTINF:-1 tvg-id="tringkids.al" tvg-name="Tring Kids" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Tring Kids
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11553
+#EXTINF:-1 tvg-id="tiptv.al" tvg-name="TIP TV ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",TIP TV ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/248
+#EXTINF:-1 tvg-id="tiptv.al" tvg-name="TIP TV ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",TIP TV ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9528
+#EXTINF:-1 tvg-id="juniortv.al" tvg-name="Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Junior
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2210
+#EXTINF:-1 tvg-id="" tvg-name="RTV 21 Junior" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",RTV 21 Junior
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11533
+#EXTINF:-1 tvg-id="rtshfemijë.al" tvg-name="RTSH Fëmijë" tvg-logo="https://www.google.com/s2/favicons?domain=rtsh.al&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",RTSH Fëmijë
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44136
+#EXTINF:-1 tvg-id="" tvg-name="Cartoon Network" tvg-logo="https://www.google.com/s2/favicons?domain=cartoonnetwork.com&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Cartoon Network
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9505
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon" tvg-logo="https://www.google.com/s2/favicons?domain=nick.com&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Nickelodeon
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180639
+#EXTINF:-1 tvg-id="" tvg-name="Nicktoons" tvg-logo="https://www.google.com/s2/favicons?domain=nick.com&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Nicktoons
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180640
+#EXTINF:-1 tvg-id="" tvg-name="Boomerang" tvg-logo="https://ui-avatars.com/api/?name=Boomerang&size=256&background=C2410C&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Boomerang
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9506
+#EXTINF:-1 tvg-id="" tvg-name="BabyTV" tvg-logo="https://www.google.com/s2/favicons?domain=babytv.com&sz=256" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",BabyTV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2211
+#EXTINF:-1 tvg-id="" tvg-name="Tom and Jerry ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Tom%20and%20Jerry&size=256&background=C2410C&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Tom and Jerry ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/45570
+#EXTINF:-1 tvg-id="" tvg-name="X Kids" tvg-logo="https://ui-avatars.com/api/?name=X%20Kids&size=256&background=C2410C&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",X Kids
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/15581
+#EXTINF:-1 tvg-id="" tvg-name="Sofia" tvg-logo="https://ui-avatars.com/api/?name=Sofia&size=256&background=C2410C&color=FFFFFF&bold=true&rounded=true&length=2&format=png" group-title="🧸 ┃ FËMIJË & ANIMACION ᴴᴰ",Sofia
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/618
+#EXTINF:-1 tvg-id="expshkence.al" tvg-name="Explorer Shkencë" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Explorer Shkencë
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9545
+#EXTINF:-1 tvg-id="expnatyra.al" tvg-name="Explorer Natyrë" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Explorer Natyrë
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1848
+#EXTINF:-1 tvg-id="exphistori.al" tvg-name="Explorer Histori" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Explorer Histori
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/230
+#EXTINF:-1 tvg-id="tringplanet.al" tvg-name="Tring Planet" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Tring Planet
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9519
+#EXTINF:-1 tvg-id="tringplanet.al" tvg-name="Tring Planet ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Tring Planet ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/625
+#EXTINF:-1 tvg-id="tringworld.al" tvg-name="Tring World" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Tring World
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/627
+#EXTINF:-1 tvg-id="tringworld.al" tvg-name="Tring World ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Tring World ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9510
+#EXTINF:-1 tvg-id="" tvg-name="Tring History" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Tring History
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9522
+#EXTINF:-1 tvg-id="" tvg-name="Tring History ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=tring.al&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Tring History ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1849
+#EXTINF:-1 tvg-id="" tvg-name="Art Doku 1 ᴴᴰ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Logo-artmotion.png" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Art Doku 1 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/18240
+#EXTINF:-1 tvg-id="nationalgeographic.al" tvg-name="National Geographic ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=nationalgeographic.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",National Geographic ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3310
+#EXTINF:-1 tvg-id="" tvg-name="National Geographic ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=nationalgeographic.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",National Geographic ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180638
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Channel" tvg-logo="https://www.google.com/s2/favicons?domain=discovery.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Discovery Channel
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12583
+#EXTINF:-1 tvg-id="" tvg-name="Discovery ID ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=discovery.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Discovery ID ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180437
+#EXTINF:-1 tvg-id="" tvg-name="Discovery ID ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=discovery.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Discovery ID ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180619
+#EXTINF:-1 tvg-id="" tvg-name="Animal Planet ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=animalplanet.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Animal Planet ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12582
+#EXTINF:-1 tvg-id="" tvg-name="Animal Planet ˢᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=animalplanet.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Animal Planet ˢᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180617
+#EXTINF:-1 tvg-id="" tvg-name="Travel Channel ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=travelchannel.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Travel Channel ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180435
+#EXTINF:-1 tvg-id="" tvg-name="Travel Channel" tvg-logo="https://www.google.com/s2/favicons?domain=travelchannel.com&sz=256" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Travel Channel
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/232
+#EXTINF:-1 tvg-id="" tvg-name="Sky Shkencë" tvg-logo="https://ui-avatars.com/api/?name=Sky%20Shkenc%C3%AB&size=256&background=065F46&color=A7F3D0&bold=true&rounded=true&length=2&format=png" group-title="🌍 ┃ DOKUMENTARË & SHKENCË ᴴᴰ",Sky Shkencë
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9487
+#EXTINF:-1 tvg-id="" tvg-name="A-Mol TV" tvg-logo="https://ui-avatars.com/api/?name=A-Mol%20TV&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",A-Mol TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9507
+#EXTINF:-1 tvg-id="" tvg-name="Alb Music ᶠᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Alb%20Music&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Alb Music ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11458
+#EXTINF:-1 tvg-id="" tvg-name="Alb Swiss" tvg-logo="https://ui-avatars.com/api/?name=Alb%20Swiss&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Alb Swiss
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/17526
+#EXTINF:-1 tvg-id="" tvg-name="Ballkanika" tvg-logo="https://ui-avatars.com/api/?name=Ballkanika&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Ballkanika
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2186
+#EXTINF:-1 tvg-id="" tvg-name="BBF" tvg-logo="https://ui-avatars.com/api/?name=BBF&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",BBF
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2206
+#EXTINF:-1 tvg-id="" tvg-name="BBF Music" tvg-logo="https://ui-avatars.com/api/?name=BBF%20Music&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",BBF Music
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9547
+#EXTINF:-1 tvg-id="" tvg-name="Dasma" tvg-logo="https://ui-avatars.com/api/?name=Dasma&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Dasma
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/670
+#EXTINF:-1 tvg-id="tvarta.al" tvg-name="Elrodi" tvg-logo="https://ui-avatars.com/api/?name=Elrodi&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Elrodi
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/613
+#EXTINF:-1 tvg-id="" tvg-name="First Kosova" tvg-logo="https://ui-avatars.com/api/?name=First%20Kosova&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",First Kosova
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1299
+#EXTINF:-1 tvg-id="" tvg-name="Folk" tvg-logo="https://ui-avatars.com/api/?name=Folk&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Folk
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9543
+#EXTINF:-1 tvg-id="" tvg-name="Folk+" tvg-logo="https://ui-avatars.com/api/?name=Folk%2B&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Folk+
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2205
+#EXTINF:-1 tvg-id="" tvg-name="Melody.TV" tvg-logo="https://ui-avatars.com/api/?name=Melody.TV&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Melody.TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/180636
+#EXTINF:-1 tvg-id="" tvg-name="MTV Kosova" tvg-logo="https://ui-avatars.com/api/?name=MTV%20Kosova&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",MTV Kosova
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12593
+#EXTINF:-1 tvg-id="" tvg-name="My Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/18/Digitalb_logo.png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",My Music
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2195
+#EXTINF:-1 tvg-id="rtshmuzikë.al" tvg-name="RTSH Muzikë" tvg-logo="https://i.imgur.com/B9ZAhXA.png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTSH Muzikë
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2188
+#EXTINF:-1 tvg-id="" tvg-name="RTV 21 MIX ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTV 21 MIX ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2192
+#EXTINF:-1 tvg-id="rtv21.al" tvg-name="RTV 21 Plus ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTV 21 Plus ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3313
+#EXTINF:-1 tvg-id="" tvg-name="RTV 21 Plus" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTV 21 Plus
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9538
+#EXTINF:-1 tvg-id="rtv21popullore.al" tvg-name="RTV 21 Popullore ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTV 21 Popullore ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3312
+#EXTINF:-1 tvg-id="" tvg-name="RTV 21 Popullore ᴴᴰ" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTV 21 Popullore ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/3496
+#EXTINF:-1 tvg-id="rtv21popullore.al" tvg-name="RTV 21 Popullore" tvg-logo="https://www.google.com/s2/favicons?domain=rtv21.tv&sz=256" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",RTV 21 Popullore
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9537
+#EXTINF:-1 tvg-id="" tvg-name="STV Folk" tvg-logo="https://ui-avatars.com/api/?name=STV%20Folk&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",STV Folk
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11484
+#EXTINF:-1 tvg-id="" tvg-name="Super Folk" tvg-logo="https://ui-avatars.com/api/?name=Super%20Folk&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Super Folk
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1858
+#EXTINF:-1 tvg-id="" tvg-name="Supersonic TV" tvg-logo="https://ui-avatars.com/api/?name=Supersonic%20TV&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Supersonic TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1859
+#EXTINF:-1 tvg-id="" tvg-name="TV Sharri" tvg-logo="https://ui-avatars.com/api/?name=TV%20Sharri&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",TV Sharri
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/356750
+#EXTINF:-1 tvg-id="" tvg-name="Zico TV" tvg-logo="https://ui-avatars.com/api/?name=Zico%20TV&size=256&background=831843&color=FBCFE8&bold=true&rounded=true&length=2&format=png" group-title="🎵 ┃ MUZIKË & FOLK ᴴᴰ",Zico TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9483
+#EXTINF:-1 tvg-id="" tvg-name="Medina Live" tvg-logo="https://ui-avatars.com/api/?name=Medina%20Live&size=256&background=064E3B&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="🕌 ┃ FETARE & ISLAME ᴴᴰ",Medina Live
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9540
+#EXTINF:-1 tvg-id="" tvg-name="Mekka Live" tvg-logo="https://ui-avatars.com/api/?name=Mekka%20Live&size=256&background=064E3B&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="🕌 ┃ FETARE & ISLAME ᴴᴰ",Mekka Live
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9539
+#EXTINF:-1 tvg-id="" tvg-name="Peace TV" tvg-logo="https://ui-avatars.com/api/?name=Peace%20TV&size=256&background=064E3B&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="🕌 ┃ FETARE & ISLAME ᴴᴰ",Peace TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/2203
+#EXTINF:-1 tvg-id="" tvg-name="Pendimi ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Pendimi&size=256&background=064E3B&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="🕌 ┃ FETARE & ISLAME ᴴᴰ",Pendimi ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43959
+#EXTINF:-1 tvg-id="" tvg-name="RTV Islam" tvg-logo="https://ui-avatars.com/api/?name=RTV%20Islam&size=256&background=064E3B&color=FDE047&bold=true&rounded=true&length=2&format=png" group-title="🕌 ┃ FETARE & ISLAME ᴴᴰ",RTV Islam
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9536
+#EXTINF:-1 tvg-id="" tvg-name="Arta TV ᶠᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Arta%20TV&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Arta TV ᶠᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/9548
+#EXTINF:-1 tvg-id="" tvg-name="Diaspora TV" tvg-logo="https://ui-avatars.com/api/?name=Diaspora%20TV&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Diaspora TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/44138
+#EXTINF:-1 tvg-id="" tvg-name="Drita TV" tvg-logo="https://ui-avatars.com/api/?name=Drita%20TV&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Drita TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/13660
+#EXTINF:-1 tvg-id="" tvg-name="Fontana" tvg-logo="https://ui-avatars.com/api/?name=Fontana&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Fontana
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11453
+#EXTINF:-1 tvg-id="" tvg-name="Mitrovica TV" tvg-logo="https://ui-avatars.com/api/?name=Mitrovica%20TV&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Mitrovica TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/170839
+#EXTINF:-1 tvg-id="" tvg-name="Roma TV" tvg-logo="https://ui-avatars.com/api/?name=Roma%20TV&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Roma TV
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/38358
+#EXTINF:-1 tvg-id="" tvg-name="Syri Blue" tvg-logo="https://ui-avatars.com/api/?name=Syri%20Blue&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Syri Blue
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11552
+#EXTINF:-1 tvg-id="" tvg-name="Tele One 3 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Tele%20One%203&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Tele One 3 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43935
+#EXTINF:-1 tvg-id="" tvg-name="Tele One 4 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Tele%20One%204&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Tele One 4 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43936
+#EXTINF:-1 tvg-id="" tvg-name="Tele One 5 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Tele%20One%205&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Tele One 5 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43937
+#EXTINF:-1 tvg-id="" tvg-name="Tele One 6 ᴴᴰ" tvg-logo="https://ui-avatars.com/api/?name=Tele%20One%206&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",Tele One 6 ᴴᴰ
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/43938
+#EXTINF:-1 tvg-id="" tvg-name="TV Besa" tvg-logo="https://ui-avatars.com/api/?name=TV%20Besa&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",TV Besa
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/12577
+#EXTINF:-1 tvg-id="" tvg-name="TV Dielli" tvg-logo="https://ui-avatars.com/api/?name=TV%20Dielli&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",TV Dielli
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/11450
+#EXTINF:-1 tvg-id="" tvg-name="TV Koha" tvg-logo="https://ui-avatars.com/api/?name=TV%20Koha&size=256&background=0F172A&color=E2E8F0&bold=true&rounded=true&length=2&format=png" group-title="📡 ┃ LOKALE & DIASPORA ᴴᴰ",TV Koha
+http://1sn.ns1.name:18800/steliosFull/deZfuHJU/1850
